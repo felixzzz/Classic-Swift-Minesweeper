@@ -1,0 +1,32 @@
+# Xcode
+#
+# gitignore contributors: remember to keep this file platform-agnostic
+# gitignore developers: add platform-specific rules in the appropriate section
+#
+# Created by https://www.toptal.com/developers/gitignore/api/xcode,swift
+# Edit at https://www.toptal.com/developers/gitignore?templates=xcode,swift
+
+### Swift ###
+# Swift Package Manager
+#
+# Add this line if you want to avoid checking in source code from dependencies.
+# Packages/
+.build/
+/*.xcodeproj
+xcuserdata/
+DerivedData/
+*~
+.DS_Store
+
+### Xcode ###
+# Xcode
+#
+# gitignore contributors: remember to keep this file platform-agnostic
+# gitignore developers: add platform-specific rules in the appropriate section
+build/
+DerivedData/
+.DS_Store
+*/SourcePackages/
+.swiftpm
+
+# End of https://www.toptal.com/developers/gitignore/api/xcode,swift
